@@ -36,7 +36,7 @@
     "node-canvas-with-twemoji-and-discord-emoji": "^1.2.1",
     "node-fetch": "^3.2.10",
     "node-superfetch": "^0.1.11",
-    "nodemon": "^2.0.20",
+    "nodemon": "^3.1.15",
     "old-wio.db": "^4.0.10",
     "parse-ms": "^2.1.0",
     "path": "^0.12.7",
